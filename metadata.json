@@ -1,0 +1,6 @@
+{
+  "name": "NOXARA",
+  "description": "Website PHP Native responsif browser HP dengan tema Teal Ocean Premium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
